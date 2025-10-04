@@ -1,0 +1,31 @@
+.playButton {
+  z-index: 100;
+  position: relative;
+  margin: 1.8rem 0 3.6rem 0;
+  margin-top: 1.8rem;
+  letter-spacing: 0.1rem;
+  font-family: "Fredoka";
+  display: inline-block;
+  padding: 0.9rem 2.7rem;
+  border-radius: 9999rem;
+  color: #431a63;
+  font-size: 1.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  border: 0.18rem solid #431a63;
+  background: #f8bc2e;
+  box-shadow: 0 0.45rem 1.35rem rgba(0, 0, 0, 0.4);
+  transition: transform 0.15s ease, filter 0.15s ease;
+  text-decoration: none;
+}
+
+.playButton:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.playButton:active {
+  transform: scale(0.97);
+  filter: brightness(0.9);
+}

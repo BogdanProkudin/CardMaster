@@ -1,0 +1,69 @@
+.inputContainer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  max-width: 408px;
+  width: 100%;
+
+  padding-bottom: 0;
+  padding-top: 0;
+}
+.input {
+  font-size: 1.2rem;
+  padding: 0.8rem;
+
+  border-radius: 0.5rem;
+  width: 100%;
+  padding-right: 0;
+  background-color: #512091;
+  border: 2px solid transparent;
+  outline: none;
+  color: #d79fea;
+
+  &::placeholder {
+    font-size: 1.4rem;
+    color: #d79fea;
+  }
+}
+
+.input:focus {
+  border: 2px solid #f8bc2e;
+  background-color: #5d2a9e;
+}
+.errorMessage {
+  width: 100%;
+  text-align: left;
+  color: #ff4d6d;
+  font-size: 0.9rem;
+  margin-top: 0.4rem;
+
+  font-weight: 600;
+}
+
+.inputError {
+  border: 0.2rem solid #ff4d6d;
+  background-color: rgb(54 32 94);
+}
+.inputError:-webkit-autofill,
+.inputError:-webkit-autofill:hover,
+.inputError:-webkit-autofill:focus,
+.inputError:-webkit-autofill:active .inputError:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px rgb(54 32 94) inset !important; /* твой цвет фона */
+  box-shadow: 0 0 0px 1000px rgb(54 32 94) inset !important;
+  -webkit-text-fill-color: #d79fea !important; /* цвет текста */
+  caret-color: #d79fea; /* цвет каретки */
+  transition: background-color 9999s ease-in-out 0s; /* костыль чтобы убрать подмену */
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0px 1000px #512091 inset !important; /* твой цвет фона */
+  box-shadow: 0 0 0px 1000px #512091 inset !important;
+  -webkit-text-fill-color: #d79fea !important; /* цвет текста */
+  caret-color: #d79fea; /* цвет каретки */
+  transition: background-color 9999s ease-in-out 0s; /* костыль чтобы убрать подмену */
+}

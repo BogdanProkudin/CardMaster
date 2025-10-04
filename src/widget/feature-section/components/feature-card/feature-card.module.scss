@@ -1,0 +1,45 @@
+.featureCard {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 16.2rem;
+  height: 16.2rem;
+
+  background: #9745cd;
+  border: 0.36rem solid rgb(29, 13, 76);
+  border-radius: 2.25rem;
+  padding: 0.9rem;
+
+  box-shadow: 0 0.25rem 0.625rem rgba(0, 0, 0, 0.2);
+  color: white;
+  text-align: center;
+  transition: transform 0.15s ease, filter 0.15s ease;
+
+  &:hover {
+    background: #f8bc2e;
+  }
+
+  img {
+    width: 9rem;
+    height: 9rem;
+  }
+
+  span {
+    font-weight: 700;
+    color: white;
+    font-size: 1.8rem;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+  }
+
+  &:active {
+    transform: scale(0.97);
+    filter: brightness(0.9);
+  }
+}

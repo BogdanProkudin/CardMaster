@@ -1,0 +1,38 @@
+.seatContainer {
+  z-index: 199;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  width: 120px;
+  border-radius: 100%;
+  position: absolute;
+
+  background-color: purple;
+}
+
+.userName {
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  span {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #ffffff;
+    text-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.2);
+    margin-bottom: 0.8rem;
+  }
+}
+
+.bottom {
+  top: 75%;
+}
+.bet {
+  top: 83%;
+}
+.top {
+  top: -73%;
+}

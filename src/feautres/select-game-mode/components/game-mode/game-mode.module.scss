@@ -1,0 +1,76 @@
+.gameMode {
+  position: relative;
+  z-index: 1; /* текст поверх скользящего фона */
+  flex: 1 0 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  cursor: pointer;
+  min-width: 50%;
+  background: transparent; /* важное: фон теперь не здесь */
+  border: none;
+  border-right: 1px solid #39139e;
+  height: 4rem;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+.gameModeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1.6rem;
+  font-weight: 600;
+  height: 100%;
+}
+.gameMode:hover {
+  transition: transform 0.25s ease, color 0.25s ease;
+  transform: scale(1.03);
+  filter: brightness(1.05);
+}
+.gameMode:focus {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.gameMode:active {
+  transform: scale(0.97);
+  filter: brightness(0.9);
+}
+.active {
+  border-radius: 1.5rem;
+  border-right: none;
+}
+
+.noBorder {
+  border-right: none;
+}
+.helpIcon {
+  user-select: none;
+  top: 0;
+  right: 10px;
+  position: absolute;
+}
+
+.helpButton {
+  position: relative; /* теперь тултип будет относительно кнопки */
+  background: transparent;
+  border: none;
+  padding: 0;
+  bottom: 3rem;
+  left: 20%;
+  cursor: pointer;
+}
+
+.firstButton {
+  left: 31%;
+}
+.helpIcon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  user-select: none;
+}

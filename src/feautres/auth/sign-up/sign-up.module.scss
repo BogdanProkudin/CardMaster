@@ -1,0 +1,55 @@
+.pageContainer {
+  position: relative;
+  display: flex;
+  width: 100%;
+}
+
+.textContainer {
+  margin-bottom: 1rem;
+
+  max-height: max-content;
+}
+
+.title {
+  font-size: 5.4rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #ffffff;
+  text-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.2);
+  margin-bottom: 0.8rem;
+}
+.subTitle {
+  font-size: 1.7rem;
+  font-weight: 400;
+  color: #e1d6ff;
+  position: relative;
+}
+
+.left {
+  height: 650px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right {
+  height: 100%;
+  position: relative;
+}
+
+.backgroundImage {
+  position: absolute;
+
+  left: -8rem;
+  top: -10.5rem;
+  right: 0;
+  bottom: 0;
+  background: url("/nosorog-sit.webp");
+  background-size: contain;
+
+  background-position: left;
+  background-repeat: no-repeat;
+  width: 68rem;
+  height: 65rem;
+  z-index: 10;
+}

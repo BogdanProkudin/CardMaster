@@ -1,0 +1,15 @@
+.featureSection {
+  width: 100%;
+}
+
+.flexContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.8rem;
+
+  span {
+    color: white;
+    font-size: 1.35rem;
+  }
+}

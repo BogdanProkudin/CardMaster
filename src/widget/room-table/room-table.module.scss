@@ -1,0 +1,78 @@
+.scene {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  perspective: 900px;
+  overflow: hidden;
+}
+
+.table {
+  position: relative;
+  width: min(1100px, 90vw);
+  aspect-ratio: 16 / 9;
+}
+
+.tableBg {
+  overflow: hidden;
+  transform: rotateX(16deg);
+  transform-style: preserve-3d;
+  position: relative;
+
+  inset: 0;
+  background: url("/nosorog-room-table.png") center / cover no-repeat;
+  min-height: 44rem;
+}
+
+.anchor {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 40%;
+}
+
+.cardContainer {
+  position: fixed;
+  top: 46%;
+  left: 51.5%;
+  transform: translate(-50%, calc(-50% + 6%)) rotateX(4deg);
+  display: flex;
+  gap: 0.5rem;
+  width: 14rem;
+}
+
+.card {
+  z-index: 100;
+  --w: 80px;
+  --h: 130px;
+  width: var(--w);
+  height: var(--h);
+  border-radius: 10px;
+  background: linear-gradient(#fff, #f4f4f4);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28), 0 1px 0 rgba(0, 0, 0, 0.15) inset;
+  transform: rotateX(-40deg);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+  background-color: red;
+  &:hover {
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    transform: rotateX(-20deg) translateY(-20px) translateZ(10px);
+    background-color: green;
+  }
+}
+
+/* чутка адаптива */
+@media (max-width: 1015px) {
+  .cardContainer {
+    top: 43%;
+    left: 50%;
+    width: 10rem;
+  }
+  .card {
+    --w: 64px;
+    --h: 96px;
+  }
+}

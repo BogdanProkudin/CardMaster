@@ -1,0 +1,50 @@
+.depositeButtonContainer {
+  display: flex;
+  align-items: center;
+  width: 16rem;
+  height: 60px;
+  background-color: #300e67;
+  border-radius: 10px;
+  user-select: none;
+}
+
+.depositeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60px;
+  width: 11rem;
+  padding: 0.5rem;
+  background-color: #381471;
+  border: 3px solid #300e67;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+  text-decoration: none;
+}
+
+.depositeButton:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+.depositeButton:focus {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.depositeButton:active {
+  transform: scale(0.97);
+  filter: brightness(0.9);
+}
+
+.divider {
+  user-select: none;
+  margin-left: 0.5rem;
+  margin-right: 0.75rem;
+  width: 0.2rem;
+  height: 50%;
+  background-color: #fdbb0f;
+}

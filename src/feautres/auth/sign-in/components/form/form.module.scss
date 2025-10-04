@@ -1,0 +1,104 @@
+.form {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 100;
+
+  margin-bottom: 2.5rem;
+  width: 100%;
+  max-width: 30rem;
+  background-color: #311468;
+  border-radius: 2rem;
+}
+.inputRow {
+  display: flex;
+  flex-direction: column;
+  margin-top: 2rem;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.createAccountButton {
+  z-index: 100;
+  position: relative;
+  margin: 1.8rem 0 1rem 0;
+  margin-top: 0.9rem;
+  letter-spacing: 0.1rem;
+  font-family: "Fredoka";
+  display: inline-block;
+  padding: 0.9rem 1.35rem;
+  border-radius: 9999rem;
+  width: 80%;
+  color: #431a63;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  border: 0.18rem solid #431a63;
+  background: #f8bc2e;
+  box-shadow: 0 0.45rem 1.35rem rgba(0, 0, 0, 0.4);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.createAccountButton:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.createAccountButton:active {
+  transform: scale(0.97);
+  filter: brightness(0.9);
+}
+
+.loading {
+  cursor: progress;
+  background: #f8bb2e6b;
+}
+.loading:hover {
+  transform: none;
+}
+
+.loading:active {
+  transform: none;
+}
+
+.buttonContainer {
+  max-width: 480px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.bottomContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.redirectText {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #e1d6ff;
+  position: relative;
+}
+.redirectLink {
+  color: #f8bc2e;
+  text-decoration: none;
+  font-size: 1.4rem;
+}
+
+.redirectLink:hover {
+  text-decoration: underline;
+}
+
+.errorMessage {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  text-align: left;
+  color: #ff4d6d;
+  font-size: 1.2rem;
+  font-weight: 600;
+}

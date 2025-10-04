@@ -1,0 +1,36 @@
+.selectGameModeContainer {
+  max-width: 25rem;
+  height: 5rem;
+  width: 100%;
+  background-color: #300e67;
+  border-radius: 1.5rem;
+  margin-top: 1rem;
+}
+
+.gameModeContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  --active-index: 1;
+  padding-left: 10px;
+  padding-right: 10px;
+  &::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    bottom: 6px;
+    left: 6px;
+    width: calc(50% - 6px); /* под одну кнопку */
+    border-radius: 1.2rem;
+    background: #4b1c91;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35),
+      inset 0 -6px 10px rgba(255, 255, 255, 0.06);
+    transition: transform 0.45s cubic-bezier(0.25, 1.5, 0.5, 1);
+    transform: translateX(calc(var(--active-index, 0) * 100%));
+  }
+}
+
+.active {
+  --active-index: 0;
+}

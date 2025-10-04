@@ -1,0 +1,12 @@
+.userAvatarContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 70px;
+  max-height: 70px;
+  height: 100%;
+  width: 100%;
+  background-color: #8b43d1;
+  border-radius: 100%;
+  z-index: 100;
+}

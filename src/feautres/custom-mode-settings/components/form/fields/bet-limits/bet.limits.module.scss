@@ -1,0 +1,77 @@
+.betLimitsContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.7rem;
+  min-height: 72px;
+}
+.betLimitsLeft {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  span {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    overflow: hidden;
+  }
+}
+
+.betLimitsIcon {
+  transform: scale(1.5);
+  transition: transform 0.45s cubic-bezier(0.25, 1.5, 0.5, 1);
+}
+
+.betLimitsRight {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.betLimitsInputContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.betLimitsInput {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 7.2rem;
+  height: 60px;
+  background-color: hsl(263 75% 19%);
+  border-radius: 10px;
+  color: white;
+  font-size: 1.6rem;
+  padding-left: 0.5rem;
+  font-weight: 500;
+  border: 3px solid transparent;
+  outline: none;
+  &::placeholder {
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+  &:focus {
+    border: 3px solid #4b1c91;
+  }
+}
+
+.error {
+  border: 2px solid #ff4d6d;
+  &:focus {
+    border: 2px solid #ff4d6d;
+  }
+}
+
+.errorMessage {
+  top: 4rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  left: 2rem;
+  color: #ff4d6d;
+  position: absolute;
+}
